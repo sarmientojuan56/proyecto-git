@@ -5,7 +5,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox     # ttk trae el Combobox; messagebox, los avisos
 
 #programas disponibles para el registro de estudiantes
-PROGRAMAS = ["Ingeniería Industrial", "Tecnólogo en Desarrollo de Software", "Ingeniería Electrónica", "Trabajo Social", "Tecnólogo Agroambiental", "Tecnología en Alimentos"]
+PROGRAMAS = ["Ingeniería Industrial", "Ingeniería en sistemas","Tecnólogo en Desarrollo de Software", "Ingeniería Electrónica", "Trabajo Social", "Tecnólogo Agroambiental", "Tecnología en Alimentos"]
 estudiantes = []
 
 
